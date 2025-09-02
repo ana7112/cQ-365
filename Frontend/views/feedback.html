@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="../Style/feedback.css">
+</head>
+<body>
+    <header>
+        <h1>Feedback</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="counsellor.html">Counsellor</a></li>
+                <li><a href="feedback.html" class="active">Feedback</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="feedback-form-section">
+            <h2>We Value Your Feedback</h2>
+            <p>Please let us know your thoughts about our services. Your feedback helps us improve!</p>
+            <form action="#" method="post" class="feedback-form">
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="rating">Rate Us:</label>
+                <select id="rating" name="rating" required>
+                    <option value="" disabled selected>Select a rating</option>
+                    <option value="5">5 - Excellent</option>
+                    <option value="4">4 - Very Good</option>
+                    <option value="3">3 - Good</option>
+                    <option value="2">2 - Fair</option>
+                    <option value="1">1 - Poor</option>
+                </select>
+
+                <label for="message">Your Feedback:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your feedback here..." required></textarea>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+        </section>
+
+        <section class="reviews-section">
+            <h2>What Others Are Saying</h2>
+            <div class="reviews-container">
+                <div class="review-card">
+                    <p>"The counsellors are very knowledgeable and helpful. Highly recommend!"</p>
+                    <span>- John Doe</span>
+                </div>
+                <div class="review-card">
+                    <p>"I received valuable guidance for my career. Thank you for the support!"</p>
+                    <span>- Jane Smith</span>
+                </div>
+                <div class="review-card">
+                    <p>"Amazing experience! The team truly cares about students' success."</p>
+                    <span>- Sarah Johnson</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Career Quest. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance Portal - Class 10</title>
+  <link rel="stylesheet" href="../Style/school1.css">
+  <script src="../Functionality/school10.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Career Guidance Portal</h1>
+    <p>Helping Class 10 Students Choose the Right Path</p>
+  </header>
+
+  <!-- Navigation -->
+     <nav>
+      <ul>
+        <li><a href="../views/index.html">Home</a></li>
+        <li><a href="../views/career_assessment.html">Career Assessment</a></li>
+        <li><a href="../views/contact.html">Contact Us</a></li>
+        <li><a href="../views/login.html">Login</a></li>
+      </ul>
+    </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Discover Your Future After Class 10</h2>
+      <p>Explore Science, Commerce, Arts, Vocational and IT courses.  
+         Find out what suits your interests and future goals.</p>
+      <button onclick="document.getElementById('careers').scrollIntoView({behavior:'smooth'})">
+        Explore Careers
+      </button>
+    </div>
+   
+  </section>
+ <section id="details" class="career-details">
+    <h3>Career Details</h3>
+    <p>Select a career option to view details.</p>
+  </section>
+  <!-- Career Options -->
+  <main class="main-container">
+    <h2 id="careers">Career Options After Class 10</h2>
+
+    <div class="career-section">
+      <h3>Science Stream</h3>
+      <img src="https://img.icons8.com/color/96/physics.png" class="career-image" alt="Science">
+      <ul>
+        <li><a href="#" onclick="showDetails('science')">Details</a></li>
+      </ul>
+    </div>
+
+    <div class="career-section">
+      <h3>Commerce Stream</h3>
+      <img src="https://img.icons8.com/color/96/accounting.png" class="career-image" alt="Commerce">
+      <ul>
+        <li><a href="#" onclick="showDetails('commerce')">Details</a></li>
+      </ul>
+    </div>
+
+    <div class="career-section">
+      <h3>Arts / Humanities</h3>
+      <img src="https://img.icons8.com/color/96/literature.png" class="career-image" alt="Arts">
+      <ul>
+        <li><a href="#" onclick="showDetails('arts')">Details</a></li>
+      </ul>
+    </div>
+
+    <div class="career-section">
+      <h3>Vocational Courses</h3>
+      <img src="https://img.icons8.com/color/96/technical-support.png" class="career-image" alt="Vocational">
+      <ul>
+        <li><a href="#" onclick="showDetails('vocational')">Details</a></li>
+      </ul>
+    </div>
+
+    <div class="career-section">
+      <h3>IT & Computer Courses</h3>
+      <img src="https://img.icons8.com/color/96/computer.png" class="career-image" alt="IT Courses">
+      <ul>
+        <li><a href="#" onclick="showDetails('it')">Details</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <!-- Details Section -->
+  
+
+  <!-- About Us Section -->
+  <section id="about" class="about-us-section">
+    <h2>About Us</h2>
+    <p>We aim to help Class 10 students explore their career options 
+       in Science, Commerce, Arts, and Vocational fields.  
+       Our mission is to make career planning easy and clear for students.</p>
+
+    <div class="our-values">
+      <h3>Our Values</h3>
+      <ul>
+        <li> Student-Centered Guidance</li>
+        <li> Practical Career Insights</li>
+        <li> Easy-to-Understand Information</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Career Guidance Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

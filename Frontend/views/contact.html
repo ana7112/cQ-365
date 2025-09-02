@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Career Quest</title>
+    <link rel="stylesheet" href="../Style/styles.css">
+    <style>
+        /* Style the contact form */
+        body {
+            background: white;/*linear-gradient(to right, hsl(215, 77%, 62%), #032f68f8);  Blue gradient background */
+        }
+        .contact-form {
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+           /* background-color: #9b9ce7;*/
+            background: linear-gradient(to right, hsla(344, 65%, 42%, 0.541), #251b5f84); /* Blue gradient background */
+
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-size: 16px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .contact-form input[type="submit"] {
+            background-color: #333;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .contact-form input[type="submit"]:hover {
+            background-color: #555;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            margin-top: 10px;
+        }
+
+        .footer-links a {
+            color: #f1f1f1;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .footer-links a:hover {
+            color: #5a6fcc;
+        }
+
+        .about-us {
+            display: none;
+            margin-top: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .about-us h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Career Quest</h1>
+        <nav>
+            <ul>
+                <!-- <li><a href="class-9-10" class="button">Class 9 & 10</a></li>
+                <li><a href="#class-11-12" class="button">Class 11 & 12</a></li>
+                <li><a href="college student.html" class="button">College Students</a></li>
+                <li><a href="career assessment.html" class="button">Career Assessment</a></li>
+                <li><a href="contact.html" class="button">Contact Us</a></li> <!-- Stay on this page -->
+                <li><a href="../views/login.html" class="button">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contact" class="contact-form">
+            <h2>Contact Us</h2>
+            <form action="submit_contact_form.php" method="POST">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required placeholder="Enter your email address">
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="Enter the subject of your message">
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required placeholder="Write your message here..."></textarea>
+
+                <input type="submit" value="Send Message">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Career Quest. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#about-us">About Us</a> | 
+                <a href="#privacy-policy">Privacy Policy</a> | 
+                <a href="#terms-of-service">Terms of Service</a>
+            </div>
+            <div class="about-us" id="about-us">
+                <h3>About Us</h3>
+                <p>Career Quest is dedicated to providing personalized guidance for students at various stages of their educational journey...</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            var aboutUsSection = document.getElementById('about-us');
+            var windowHeight = window.innerHeight;
+            var scrollPosition = window.scrollY + windowHeight;
+            var documentHeight = document.documentElement.scrollHeight;
+
+            if (scrollPosition >= documentHeight - 100) {
+                aboutUsSection.style.display = 'block'; // Show About Us
+            }
+        });
+    </script>
+</body>
+</html>

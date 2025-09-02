@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Career Quest</title>
+   
+    <link rel="stylesheet" href="../Style/logst.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <main>
+       <div class="login-section"> <!-- Login Form Section -->
+        <div class="login-container">
+            <h2>Login to Your Account</h2>
+            <form id="login-form" method="POST" action="index.html">
+                <div class="input-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <div class="button-group">
+                    <button type="submit" id="login-btn">Login</button>
+                </div>
+                <p>Do not have an account? <a href="register.html">Register here</a></p>
+            </form>
+        </div>
+
+        <!-- Student Doubt Section -->
+        <div class="student-section">
+             
+                <div class="thought text bubble">  </div>
+                <div class="thought-bubble">
+                
+                <div class="cloud-blob one"></div>
+                <div class="cloud-blob two"></div>
+                <div class="cloud-blob three"></div>
+                <div class="cloud-blob four"></div>
+                <div class="cloud-blob five"></div>
+              
+                <div class="cloud-blob six"></div>
+                <div class="cloud-blob seven"></div>
+                <div class="cloud-blob eight"></div>
+                <div class="cloud-blob nine"></div>
+                <div class="cloud-blob ten"></div>
+                <div class="cloud-blob b1"></div>
+                <div class="cloud-blob b2"></div>
+                <div class="cloud-blob b3"></div>
+                <p class="doubt-text">What should I study next ?</p>
+                <!-- ...thought bubble markup... -->
+              
+            </div>
+            <div class="student">
+                <!-- fixed image path -->
+                <img src="../images/student.png" alt="student-image" class="student-image img">
+            </div>
+        </div>
+       </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Career Quest. All rights reserved.</p>
+    </footer>
+
+    <!-- Move JS to bottom and handle submit event -->
+    <script>
+      document.getElementById('login-form').addEventListener('submit', function(e) {
+        e.preventDefault(); // prevent default submit if you intend to redirect via JS
+        // validate here if needed
+        alert('Form submitted!');
+        window.location.href = 'index.html';
+      });
+    </script>
+</body>
+</html>

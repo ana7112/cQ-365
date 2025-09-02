@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Assessment</title>
+    <link rel="stylesheet" href="../Style/career assessment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1>Career Assessment</h1>
+        <nav>
+            <ul>
+                <li><a href="../views/index.html"class="button">Home</a></li>
+                <li><a href="../views/contact.html"class="button">Contact Us</a></li>
+                <li><a href="../views/login.html" class="button">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="career_assessment">
+            <h2>Career Assessment</h2><br>
+            <p>Take our quick career assessment to help you identify your strengths, interests, and potential career paths.</p>
+            <br>
+            <form id="assessment-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="interests">What subjects or activities interest you the most?</label>
+                <textarea id="interests" name="interests" rows="4" required></textarea>
+
+                <label for="skills">What skills do you believe you excel in?</label>
+                <textarea id="skills" name="skills" rows="4" required></textarea>
+
+                <label for="goals">What are your long-term career goals?</label>
+                <textarea id="goals" name="goals" rows="4" required></textarea>
+
+                <button type="submit" class="button">Submit Assessment</button>
+            </form>
+
+            <div id="assessment-result">
+                <!-- The result will be displayed here after form submission -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Career Quest. All rights reserved.</p>
+        <div class="footer-links">
+            <a href="#about-us">About Us</a> | 
+            <a href="#privacy-policy">Privacy Policy</a> | 
+            <a href="#terms-of-service">Terms of Service</a>
+        </div>
+        <div class="about-us" id="about-us">
+            <h3>About Us</h3>
+            <p>Career Quest is dedicated to providing personalized guidance for students at various stages of their educational journey...</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Handle form submission
+            document.getElementById('assessment-form').addEventListener('submit', function(event) {
+                event.preventDefault(); // Prevent page reload
+
+                // Collect form data
+                var name = document.getElementById('name').value;
+                var interests = document.getElementById('interests').value.toLowerCase();
+                var skills = document.getElementById('skills').value.toLowerCase();
+                var goals = document.getElementById('goals').value.toLowerCase();
+
+                // Basic logic to suggest career paths based on inputs (this can be expanded)
+                var careerSuggestions = [];
+
+                if (interests.includes("science") || skills.includes("analytical")) {
+                    careerSuggestions.push("Engineer (Mechanical, Civil, Software, etc.)");
+                }
+                if (interests.includes("arts") || skills.includes("creative")) {
+                    careerSuggestions.push("Graphic Designer, Artist, Animator");
+                }
+                if (interests.includes("business") || goals.includes("entrepreneur")) {
+                    careerSuggestions.push("Entrepreneur, Business Analyst, Marketing Specialist");
+                }
+                if (interests.includes("medicine") || skills.includes("care")) {
+                    careerSuggestions.push("Doctor, Nurse, Medical Researcher");
+                }
+                if (interests.includes("law") || skills.includes("debate")) {
+                    careerSuggestions.push("Lawyer, Judge, Paralegal");
+                }
+                if (interests.includes("computers") || skills.includes("coding")) {
+                    careerSuggestions.push("Software Developer, Data Scientist, IT Consultant");
+                }
+
+                // Correct string interpolation and HTML rendering
+                var resultMessage = `Thank you for your submission, ${name}! Based on your interests, skills, and goals, we recommend the following career paths:`;
+
+                if (careerSuggestions.length > 0) {
+                    resultMessage += "<ul>";
+                    careerSuggestions.forEach(function(career) {
+                        resultMessage += `<li>${career}</li>`; // Use backticks for template literals
+                    });
+                    resultMessage += "</ul>";
+                } else {
+                    resultMessage += "<p>We couldn't find specific recommendations based on your inputs. Please explore various career options!</p>";
+                }
+
+                document.getElementById('assessment-result').innerHTML = resultMessage;
+            });
+        });
+    </script>
+</body>
+</html>

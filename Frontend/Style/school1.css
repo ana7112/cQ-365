@@ -1,0 +1,202 @@
+/* General Styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.8;
+  background: #f4f6fc;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #3b82f6, #9333ea);
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 1.1rem;
+}
+
+header {
+  background: #4F46E5;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+nav ul li a {
+  background: #003965;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+nav ul li a:hover {
+  background:#1D4ED8;
+}
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #3b82f6, #9333ea);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 2rem;
+}
+
+.hero p {
+  margin: 15px auto;
+  max-width: 700px;
+}
+
+.hero button {
+  padding: 12px 24px;
+  border: none;
+  background: white;
+  color: #3b82f6;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero button:hover {
+  background: #e0e7ff;
+}
+
+/* Main Career Sections */
+.main-container {
+  padding: 30px;
+}
+
+h2 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.career-section {
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: white;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.career-image {
+  max-width: 80px;
+  margin-bottom: 15px;
+}
+
+.career-section h3 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.career-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.career-section ul li a {
+  text-decoration: none;
+  color: #3b82f6;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+.career-section ul li a:hover {
+  color: #9333ea;
+}
+
+/* Details Section */
+.career-details {
+  margin: 30px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background: #fff;
+  max-width: 800px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.career-details h3 {
+  margin-top: 0;
+  color: #3b82f6;
+}
+
+/* About Us */
+.about-us-section {
+  padding: 2em;
+  background-color: #f9f9f9;
+  border-top: 2px solid #ccc;
+  margin-top: 2em;
+}
+
+.about-us-section h2,
+.about-us-section h3 {
+  text-align: center;
+  color: #333;
+}
+
+.about-us-section p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #555;
+  text-align: justify;
+  margin: 0 1em 1em;
+}
+
+.our-values ul {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: auto;
+}
+
+.our-values ul li {
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+.our-values ul li::before {
+  content: "✔ ";
+  color: #3b82f6;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #333;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
